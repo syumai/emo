@@ -1,6 +1,6 @@
 module github.com/syumai/emo
 
-go 1.23.3
+go 1.25.0
 
 require github.com/ktr0731/go-fuzzyfinder v0.8.0
 
@@ -15,5 +15,5 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.27.0 // indirect
 	golang.org/x/term v0.26.0 // indirect
-	golang.org/x/text v0.20.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
